@@ -63,3 +63,7 @@ You can customize the carousel by modifying the CSS classes or by changing the o
 ## License
 
 This project is licensed under the [MIT License](LICENSE).
+
+## Change slides and test navigation
+
+The [`index.html`](index.html) slide pattern is an `.item` with a `.content` block containing the title and description. Keep the `.nav` buttons separate and keep their `prev` and `next` classes. After changing slide order, check both directions and the readability of long titles at small widths.
