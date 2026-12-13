@@ -1,5 +1,11 @@
 # Responsive Carousel 
 
+## How the carousel selects a slide
+
+The [click handler](script.js) advances by appending the first list item, or goes back by prepending the last. In [main.css](main.css) the second item supplies the visible title and description, while the next positions are styled as thumbnail previews. There is no separate active-index variable to update.
+
+The [entry page](index.html) loads Ionicons from a CDN. If the arrow graphics are missing, check that resource before changing the layout. The card layout also changes at the 650 px and 900 px ranges.
+
 This project is a responsive carousel component that can be easily integrated into any website or web application. It allows users to cycle through a set of images or content in a visually appealing and user-friendly manner.
 ![Screen](https://github.com/AndyMagwayer/responsive-carousel/blob/main/Screenshot%202023-11-28%20213208.png)
 
