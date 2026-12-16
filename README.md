@@ -63,3 +63,7 @@ You can customize the carousel by modifying the CSS classes or by changing the o
 ## License
 
 This project is licensed under the [MIT License](LICENSE).
+
+## Which buttons do what
+
+The arrow controls rearrange the slides. The **Read More** buttons inside the cards are visual placeholders: [`script.js`](script.js) only reacts to `.next` and `.prev`, and [`index.html`](index.html) does not give Read More a destination. Connect these buttons to actual detail pages before reusing the carousel for a catalog.
