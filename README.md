@@ -63,3 +63,7 @@ You can customize the carousel by modifying the CSS classes or by changing the o
 ## License
 
 This project is licensed under the [MIT License](LICENSE).
+
+## When the controls work but the pictures are blank
+
+The six slides in [the entry page](index.html) use remote image URLs for their CSS backgrounds. The [navigation script](script.js) can still rearrange slides when those hosts fail. For an offline demo, use local image files you have permission to distribute; check the image requests separately from the slide controls.
