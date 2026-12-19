@@ -63,3 +63,7 @@ You can customize the carousel by modifying the CSS classes or by changing the o
 ## License
 
 This project is licensed under the [MIT License](LICENSE).
+
+## Give delegated navigation a stable click target
+
+The document-level click handler in [script.js](script.js) matches `.next` and `.prev` on the exact event target. If placing a child icon or label inside a replacement control, test clicking the child as well as the outer control; in an adaptation, resolve the nearest matching button rather than relying on raw target markup.
