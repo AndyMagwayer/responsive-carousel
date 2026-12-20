@@ -63,3 +63,7 @@ You can customize the carousel by modifying the CSS classes or by changing the o
 ## License
 
 This project is licensed under the [MIT License](LICENSE).
+
+## Check the 650px breakpoint boundary
+
+[main.css](main.css) defines sizing ranges using `width < 650px` and `width > 650px` for narrow and intermediate widths. Exactly 650px matches neither of those conditions. Compare 649px, 650px and 651px when tuning thumbnail sizes so a one-pixel fallback does not go unnoticed.
