@@ -63,3 +63,7 @@ You can customize the carousel by modifying the CSS classes or by changing the o
 ## License
 
 This project is licensed under the [MIT License](LICENSE).
+
+## Navigation reorders the document
+
+The handlers in [script.js](script.js) move real slide elements using `append` and `prepend`. This also changes their reading and tab order. If those slides gain form fields or links, test keyboard focus after Next and Previous rather than assuming the initial tab sequence stays fixed.
