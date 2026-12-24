@@ -63,3 +63,7 @@ You can customize the carousel by modifying the CSS classes or by changing the o
 ## License
 
 This project is licensed under the [MIT License](LICENSE).
+
+## Keep reveal delays with the active slide
+
+In [main.css](main.css), only `.item:nth-of-type(2) .content` displays its text and runs the `show` keyframes. The reveal waits 0.3 s, lasts 0.75 s, and finishes with `forwards`, retaining the visible state. When adjusting transitions, verify that the active card remains readable after the animation and that fast navigation does not leave the wrong title visible.
