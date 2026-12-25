@@ -63,3 +63,8 @@ You can customize the carousel by modifying the CSS classes or by changing the o
 ## License
 
 This project is licensed under the [MIT License](LICENSE).
+
+
+## What the navigation actually supports
+
+The checked-in [script.js](script.js) only registers a document-level click handler for `.next` and `.prev`. It has no touch-swipe, keyboard-arrow, autoplay, or `Carousel` constructor implementation; those features in the overview describe potential extensions rather than this static demo. Use [index.html](index.html), which loads [main.css](main.css) and the local script, as the runnable entry point.
