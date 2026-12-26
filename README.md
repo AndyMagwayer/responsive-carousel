@@ -63,3 +63,7 @@ You can customize the carousel by modifying the CSS classes or by changing the o
 ## License
 
 This project is licensed under the [MIT License](LICENSE).
+
+## Check native CSS nesting support for the layout
+
+The stylesheet in [main.css](main.css) includes `&:nth-child(...)` inside `.item`, nested `.btn` rules under `.nav`, and nested rules within the media blocks. The static page loads that CSS directly without a preprocessing step. If only the basic cards appear in an older browser, check nesting support; a compatibility adaptation should flatten those selectors before debugging the slide-reordering logic.
