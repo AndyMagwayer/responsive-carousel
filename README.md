@@ -63,3 +63,7 @@ You can customize the carousel by modifying the CSS classes or by changing the o
 ## License
 
 This project is licensed under the [MIT License](LICENSE).
+
+## Check text contrast against every active background
+
+The `.content` rule in [main.css](main.css) uses white text and a shadow over each slide's cover-sized background image. There is no consistent opaque text panel. When replacing the artwork in [index.html](index.html), inspect contrast after each navigation at narrow and wide widths, where cropping changes the pixels behind the title. A dark gradient behind the text can improve readability without affecting the DOM order of slides.
