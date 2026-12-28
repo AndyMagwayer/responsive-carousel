@@ -63,3 +63,7 @@ You can customize the carousel by modifying the CSS classes or by changing the o
 ## License
 
 This project is licensed under the [MIT License](LICENSE).
+
+## Separate the hidden thumbnail from active content
+
+[main.css](main.css) gives the sixth `.item` opacity zero but leaves it in the absolutely positioned slide sequence. The navigation in [script.js](script.js) still moves that node into view later. When adding or removing items, check the thumbnail positions and page overflow for fewer or more than six nodes; the current positional rules assume this six-item arrangement.
