@@ -63,3 +63,7 @@ You can customize the carousel by modifying the CSS classes or by changing the o
 ## License
 
 This project is licensed under the [MIT License](LICENSE).
+
+## Add a deliberate low-motion presentation
+
+The [main.css](main.css) positional slide transitions last up to 0.75 seconds, and active content uses a blur-and-translate reveal. No reduced-motion media query is present. In an adaptation, remove the transition and animation only while also setting the active content's final opacity and transform; otherwise disabling `show` could leave the text transparent.
