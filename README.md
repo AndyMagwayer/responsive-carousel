@@ -63,3 +63,7 @@ You can customize the carousel by modifying the CSS classes or by changing the o
 ## License
 
 This project is licensed under the [MIT License](LICENSE).
+
+## Keep active slide descriptions within a short viewport
+
+[main.css](main.css) centers `.content` vertically in a full-height active item while the body hides overflow and the navigation remains fixed near the bottom of `main`. Longer replacement copy or text zoom in a landscape phone preview can cause clipping or overlap with navigation. Test the longest slide description in a short viewport, then make the content region scrollable or adapt its placement in a future integration rather than reducing text size to fit.
