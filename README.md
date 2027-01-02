@@ -63,3 +63,7 @@ You can customize the carousel by modifying the CSS classes or by changing the o
 ## License
 
 This project is licensed under the [MIT License](LICENSE).
+
+## Keep repository documentation links resolvable
+
+The overview links to `docs/README.md` for customization, but this checkout has no `docs/` directory. For the currently checked-in demo, the relevant files are [index.html](index.html), [main.css](main.css), and [script.js](script.js). After moving the demo or introducing a documentation section, verify links from the repository README itself, rather than assuming the deployment or a local working directory contains the same pages.
